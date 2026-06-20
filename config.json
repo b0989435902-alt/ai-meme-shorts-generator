@@ -1,0 +1,40 @@
+{
+  "api_keys": {
+    "huggingface_api": "YOUR_HUGGINGFACE_API_KEY",
+    "pexels_api": "YOUR_PEXELS_API_KEY",
+    "pixabay_api": "YOUR_PIXABAY_API_KEY"
+  },
+  "settings": {
+    "video_length_seconds": 30,
+    "video_width": 1080,
+    "video_height": 1920,
+    "fps": 30,
+    "font_size": 40,
+    "delay_between_videos_minutes": 5
+  },
+  "content": {
+    "humor_topics": [
+      "職場搞笑",
+      "戀愛尷尬",
+      "日��槽點",
+      "技術宅笑話",
+      "社交尷尬",
+      "美食笑話",
+      "健身房搞笑",
+      "會議室尷尬"
+    ],
+    "dialogue_style": "搞笑對話"
+  },
+  "upload": {
+    "youtube_enabled": false,
+    "tiktok_enabled": false,
+    "instagram_enabled": false,
+    "save_locally": true
+  },
+  "output_paths": {
+    "videos": "output/videos",
+    "images": "output/images",
+    "audio": "output/audio",
+    "temp": "output/temp"
+  }
+}

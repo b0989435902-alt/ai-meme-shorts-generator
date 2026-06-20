@@ -1,0 +1,13 @@
+requests==2.31.0
+pillow==10.0.0
+opencv-python==4.8.0
+google-cloud-texttospeech==2.14.0
+python-dotenv==1.0.0
+APScheduler==3.10.4
+python-twitter==3.19
+reads==0.3.3
+fake-useragent==1.4.0
+beautifulsoup4==4.12.2
+youtube-dl==2021.12.17
+tiktokapipy==0.1.8
+moviepy==1.0.3
